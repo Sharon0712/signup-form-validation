@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(135deg, #000000, #7a1313);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  background: linear-gradient(145deg, #200000, #3a0e0e);
+  color: #ffa600;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.form-label {
+  color: #ffa600;
+  font-weight: 500;
+}
+
+.form-control {
+  background-color: #000000;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 0.5rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+  border-color: #ffa600;
+  box-shadow: 0 0 5px #ffa600;
+  background-color: #1c1c1c;
+  color: #fff;
+}
+
+.form-check-label {
+  color: #ffcc70;
+}
+
+.form-check-input:checked {
+  background-color: #ffa600;
+  border-color: #ffa600;
+}
+
